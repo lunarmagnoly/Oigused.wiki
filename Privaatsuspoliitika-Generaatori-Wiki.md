@@ -45,6 +45,4 @@ See projekt on lihtne Pythoniga loodud skript, mis aitab genereerida privaatsusp
 
 ---
 
-See dokument aitab mõista projekti olemust ja kasutamist. Kui sul on ettepanekuid või soovid panustada, võta ühendust!
-
 
